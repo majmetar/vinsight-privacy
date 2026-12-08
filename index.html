@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>VINsight Privacy Policy</h1>
-<p class="updated">Last updated: December 7, 2026</p>
+<p class="updated">Last updated: December 8, 2026</p>
 
 <p>VINsight is a free OBD-II car scanner for Android. It has no ads, no accounts and no analytics of its own. This policy explains what the app does with information.</p>
 
@@ -24,6 +24,7 @@
 <h2>What leaves your phone</h2>
 <ul>
   <li><strong>Your vehicle's VIN, sent to NHTSA.</strong> When VINsight reads a VIN from the car, or you scan or type one, the app sends the VIN over HTTPS to the US National Highway Traffic Safety Administration's public vehicle database (vpic.nhtsa.dot.gov) to look up the make, model, year and engine. Nothing else is sent with it. NHTSA's handling of requests is covered by its own privacy policy.</li>
+  <li><strong>Make, model and year, sent to NHTSA for recalls.</strong> When you open Recalls or run the used-car check, the app asks NHTSA's public recall database (api.nhtsa.gov) for recalls on that make, model and model year. The VIN is not sent with this request.</li>
   <li><strong>Diagnostics from Google ML Kit.</strong> The VIN barcode and text scanner uses Google ML Kit. Images are processed on your phone and are never uploaded, but ML Kit sends Google technical information such as the device model, Android version, app version, performance figures, error codes and a per-installation identifier, which Google uses for diagnostics and usage analytics. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>.</li>
   <li><strong>Things you choose to share.</strong> When you share a report, PDF or CSV, or search the web for a code, it goes to the app or website you pick.</li>
 </ul>
@@ -32,7 +33,8 @@
 <ul>
   <li><strong>Bluetooth</strong>: to find and connect to your OBD-II adapter. On Android 11 and older, Android requires the location permission for Bluetooth scanning; VINsight never reads your location.</li>
   <li><strong>Camera</strong>: only while you scan a VIN. Frames are read on the phone and discarded.</li>
-  <li><strong>Internet</strong>: for the NHTSA lookup and for Wi-Fi OBD adapters.</li>
+  <li><strong>Internet</strong>: for the NHTSA vehicle and recall lookups and for Wi-Fi OBD adapters.</li>
+  <li><strong>Notifications</strong> (optional): to warn you during live data, for example if the engine overheats or battery voltage drops. Warnings are made on the phone; nothing is sent anywhere. You can turn them off in Settings.</li>
 </ul>
 
 <h2>Children</h2>
